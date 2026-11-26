@@ -9,5 +9,19 @@
   ],
   "tabs": {
     "mode": "auto"
+  },
+  "session": {
+    "thinking": "show",
+    "verbosity": "high",
+    "tps": true
+  },
+  "debug": {
+    "devtools": true,
+    "timing": true,
+    "turn_tokens": "verbose"
+  },
+  "keybinds": {
+    "session.verbosity.cycle": "<leader>v",
+    "opencode.debug": "<leader>d"
   }
 }
