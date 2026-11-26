@@ -12,7 +12,7 @@
   },
   "session": {
     "thinking": "show",
-    "verbosity": "high",
+    "verbosity": "medium",
     "tps": true
   },
   "debug": {
