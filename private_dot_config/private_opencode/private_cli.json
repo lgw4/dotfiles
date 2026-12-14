@@ -18,7 +18,7 @@
   "debug": {
     "devtools": true,
     "timing": true,
-    "turn_tokens": "verbose"
+    "turn_tokens": true 
   },
   "keybinds": {
     "session.verbosity.cycle": "<leader>v",
