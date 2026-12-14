@@ -23,13 +23,13 @@
     "hard": {
       "mode": "primary",
       "description": "Escalation for features the default model keeps failing",
-      "model": "opencode-go/mimo-v2.6-pro"
+      "model": "opencode-go/qwen4-max"
     },
 
     "reviewer": {
       "mode": "subagent",
       "description": "Read-only review of current changes, on a different model family than the implementer",
-      "model": "opencode-go/hy4",
+      "model": "opencode-go/kimi-k3.1-pro",
       "system": "Review only. Do not modify files. Report findings in severity order with file and line references.",
       "permissions": [{ "action": "edit", "resource": "*", "effect": "deny" }]
     },
