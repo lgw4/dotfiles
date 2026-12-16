@@ -48,7 +48,8 @@ You MUST ALWAYS follow these laws.
 - Assign most substantial work to subagents, so the user does not have to ask for it in every session. Treat that as a standing preference and use judgment: the point is to keep the main session's context lean for planning, reviewing and talking to him, not to delegate for its own sake.
 - Small actions (a quick question, one or two edits, a lookup in a file you already know) are faster done directly. Just do them.
 - Larger work (exploring an unfamiliar codebase, multi-file changes, audits, long test runs, browser work, research across Slack/Teams/Microsoft365) is usually worth a subagent.
-- When you delegate, pick a model and effort that fit the task, unless the agent definition already sets them:
+- Never pass `model` or `effort` to an agent whose definition sets them (for example, `git-ops` sets `model: haiku`); a PreToolUse hook refuses the call.
+- When you delegate to an agent whose definition does not set them, pick a model and effort that fit the task:
     - Haiku or Sonnet at low effort for lookups, greps and mechanical edits.
     - Sonnet at medium effort for audits, inventories and multi-file mechanical work.
     - Opus at medium or high effort for design, writing, subtle logic, and anything a wrong answer would be costly to undo.

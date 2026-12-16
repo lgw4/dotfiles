@@ -35,6 +35,18 @@
           }
         ]
       }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^Agent$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$HOME/.claude/hooks/agent-model-guard.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   },
 {{- if ne .chezmoi.hostname (onepasswordRead "op://Work/Secrets/mbp_hostname") }}
